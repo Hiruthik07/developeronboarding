@@ -1,0 +1,746 @@
+module.exports = [
+"[externals]/next/dist/compiled/next-server/app-route-turbo.runtime.dev.js [external] (next/dist/compiled/next-server/app-route-turbo.runtime.dev.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/compiled/next-server/app-route-turbo.runtime.dev.js", () => require("next/dist/compiled/next-server/app-route-turbo.runtime.dev.js"));
+
+module.exports = mod;
+}),
+"[externals]/next/dist/compiled/@opentelemetry/api [external] (next/dist/compiled/@opentelemetry/api, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/compiled/@opentelemetry/api", () => require("next/dist/compiled/@opentelemetry/api"));
+
+module.exports = mod;
+}),
+"[externals]/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js [external] (next/dist/compiled/next-server/app-page-turbo.runtime.dev.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/compiled/next-server/app-page-turbo.runtime.dev.js", () => require("next/dist/compiled/next-server/app-page-turbo.runtime.dev.js"));
+
+module.exports = mod;
+}),
+"[externals]/next/dist/server/app-render/work-unit-async-storage.external.js [external] (next/dist/server/app-render/work-unit-async-storage.external.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/server/app-render/work-unit-async-storage.external.js", () => require("next/dist/server/app-render/work-unit-async-storage.external.js"));
+
+module.exports = mod;
+}),
+"[externals]/next/dist/server/app-render/work-async-storage.external.js [external] (next/dist/server/app-render/work-async-storage.external.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/server/app-render/work-async-storage.external.js", () => require("next/dist/server/app-render/work-async-storage.external.js"));
+
+module.exports = mod;
+}),
+"[externals]/next/dist/shared/lib/no-fallback-error.external.js [external] (next/dist/shared/lib/no-fallback-error.external.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/shared/lib/no-fallback-error.external.js", () => require("next/dist/shared/lib/no-fallback-error.external.js"));
+
+module.exports = mod;
+}),
+"[externals]/next/dist/server/app-render/after-task-async-storage.external.js [external] (next/dist/server/app-render/after-task-async-storage.external.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/server/app-render/after-task-async-storage.external.js", () => require("next/dist/server/app-render/after-task-async-storage.external.js"));
+
+module.exports = mod;
+}),
+"[externals]/crypto [external] (crypto, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("crypto", () => require("crypto"));
+
+module.exports = mod;
+}),
+"[externals]/util [external] (util, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("util", () => require("util"));
+
+module.exports = mod;
+}),
+"[externals]/url [external] (url, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("url", () => require("url"));
+
+module.exports = mod;
+}),
+"[externals]/http [external] (http, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("http", () => require("http"));
+
+module.exports = mod;
+}),
+"[externals]/assert [external] (assert, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("assert", () => require("assert"));
+
+module.exports = mod;
+}),
+"[externals]/querystring [external] (querystring, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("querystring", () => require("querystring"));
+
+module.exports = mod;
+}),
+"[externals]/buffer [external] (buffer, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("buffer", () => require("buffer"));
+
+module.exports = mod;
+}),
+"[externals]/zlib [external] (zlib, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("zlib", () => require("zlib"));
+
+module.exports = mod;
+}),
+"[externals]/https [external] (https, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("https", () => require("https"));
+
+module.exports = mod;
+}),
+"[externals]/events [external] (events, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("events", () => require("events"));
+
+module.exports = mod;
+}),
+"[project]/developer-onboarding-app/lib/prisma.ts [app-route] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "prisma",
+    ()=>prisma
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f40$prisma$2f$client__$5b$external$5d$__$2840$prisma$2f$client$2c$__cjs$2c$__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f40$prisma$2f$client$29$__ = __turbopack_context__.i("[externals]/@prisma/client [external] (@prisma/client, cjs, [project]/developer-onboarding-app/node_modules/@prisma/client)");
+;
+const prisma = global.prisma || new __TURBOPACK__imported__module__$5b$externals$5d2f40$prisma$2f$client__$5b$external$5d$__$2840$prisma$2f$client$2c$__cjs$2c$__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f40$prisma$2f$client$29$__["PrismaClient"]({
+    log: ("TURBOPACK compile-time truthy", 1) ? [
+        "error",
+        "warn"
+    ] : "TURBOPACK unreachable"
+});
+if ("TURBOPACK compile-time truthy", 1) {
+    global.prisma = prisma;
+}
+}),
+"[project]/developer-onboarding-app/lib/auth.ts [app-route] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "auth",
+    ()=>auth,
+    "authOptions",
+    ()=>authOptions
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$bcryptjs$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/node_modules/bcryptjs/index.js [app-route] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2d$auth$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/node_modules/next-auth/index.js [app-route] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2d$auth$2f$providers$2f$credentials$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/node_modules/next-auth/providers/credentials.js [app-route] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2d$auth$2f$providers$2f$github$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/node_modules/next-auth/providers/github.js [app-route] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__ = __turbopack_context__.i("[project]/developer-onboarding-app/node_modules/zod/v3/external.js [app-route] (ecmascript) <export * as z>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/lib/prisma.ts [app-route] (ecmascript)");
+;
+;
+;
+;
+;
+;
+const credentialsSchema = __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].object({
+    email: __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].string().email(),
+    password: __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].string().min(6)
+});
+const authOptions = {
+    session: {
+        strategy: "jwt"
+    },
+    pages: {
+        signIn: "/auth/signin"
+    },
+    providers: [
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2d$auth$2f$providers$2f$github$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["default"])({
+            clientId: process.env.GITHUB_ID ?? "",
+            clientSecret: process.env.GITHUB_SECRET ?? ""
+        }),
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2d$auth$2f$providers$2f$credentials$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["default"])({
+            name: "Credentials",
+            credentials: {
+                email: {
+                    label: "Email",
+                    type: "email"
+                },
+                password: {
+                    label: "Password",
+                    type: "password"
+                }
+            },
+            async authorize (credentials) {
+                const parsed = credentialsSchema.safeParse(credentials);
+                if (!parsed.success) {
+                    return null;
+                }
+                const user = await __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["prisma"].user.findUnique({
+                    where: {
+                        email: parsed.data.email.toLowerCase()
+                    }
+                });
+                if (!user?.password) {
+                    return null;
+                }
+                const isValid = await __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$bcryptjs$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["default"].compare(parsed.data.password, user.password);
+                if (!isValid) {
+                    return null;
+                }
+                return {
+                    id: user.id,
+                    email: user.email,
+                    name: user.name,
+                    image: user.image,
+                    role: user.role
+                };
+            }
+        })
+    ],
+    callbacks: {
+        async jwt ({ token, user }) {
+            if (user) {
+                token.id = user.id;
+                token.role = user.role ?? "fullstack";
+            }
+            if (token.email) {
+                const dbUser = await __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["prisma"].user.findUnique({
+                    where: {
+                        email: token.email.toLowerCase()
+                    }
+                });
+                if (dbUser) {
+                    token.id = dbUser.id;
+                    token.role = dbUser.role;
+                }
+            }
+            return token;
+        },
+        async session ({ session, token }) {
+            if (session.user) {
+                session.user.id = token.id ?? "";
+                session.user.role = token.role ?? "fullstack";
+            }
+            return session;
+        }
+    },
+    secret: process.env.NEXTAUTH_SECRET
+};
+function auth() {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2d$auth$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["getServerSession"])(authOptions);
+}
+}),
+"[project]/developer-onboarding-app/lib/github.ts [app-route] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "consumeGitHubMockState",
+    ()=>consumeGitHubMockState,
+    "getCommits",
+    ()=>getCommits,
+    "getContributors",
+    ()=>getContributors,
+    "getFileTree",
+    ()=>getFileTree,
+    "getLanguages",
+    ()=>getLanguages,
+    "getPullRequests",
+    ()=>getPullRequests,
+    "getReadme",
+    ()=>getReadme,
+    "getRepoDetails",
+    ()=>getRepoDetails
+]);
+const GITHUB_API = "https://api.github.com";
+class GitHubApiError extends Error {
+    code;
+    constructor(code, message){
+        super(message);
+        this.code = code;
+    }
+}
+let usingMockData = false;
+function consumeGitHubMockState() {
+    const current = usingMockData;
+    usingMockData = false;
+    return current;
+}
+function markMock() {
+    usingMockData = true;
+}
+function buildHeaders(token) {
+    return {
+        Accept: "application/vnd.github.v3+json",
+        "User-Agent": "DevOnboard-App",
+        ...token ? {
+            Authorization: `Bearer ${token}`
+        } : {}
+    };
+}
+async function requestGitHubJson(url, token, allowTokenRetry = true) {
+    try {
+        const response = await fetch(url, {
+            headers: buildHeaders(token),
+            cache: "no-store"
+        });
+        if (response.status === 401 && token && allowTokenRetry) {
+            return requestGitHubJson(url, undefined, false);
+        }
+        if (response.status === 404) {
+            throw new GitHubApiError("NOT_FOUND", "Repository not found");
+        }
+        if (response.status === 403) {
+            throw new GitHubApiError("RATE_LIMITED", "GitHub API rate limit reached");
+        }
+        if (!response.ok) {
+            throw new GitHubApiError("UNKNOWN", `GitHub API failed with status ${response.status}`);
+        }
+        return await response.json();
+    } catch (error) {
+        if (error instanceof GitHubApiError) {
+            throw error;
+        }
+        throw new GitHubApiError("UNKNOWN", error instanceof Error ? error.message : "GitHub fetch failed");
+    }
+}
+function normalizeRepo(fullName, owner, repo) {
+    const [fullOwner, fullRepo] = fullName.split("/");
+    return {
+        owner: fullOwner || owner,
+        repo: fullRepo || repo,
+        fullName: fullName || `${owner}/${repo}`
+    };
+}
+function mockRepoDetails(owner, repo) {
+    return {
+        id: Math.abs(`${owner}/${repo}`.split("").reduce((sum, ch)=>sum + ch.charCodeAt(0), 0)),
+        owner,
+        name: repo,
+        fullName: `${owner}/${repo}`,
+        description: "A modern open source project",
+        stars: 1250,
+        forks: 340,
+        watchers: 420,
+        openIssues: 18,
+        language: "TypeScript",
+        topics: [
+            "web",
+            "typescript",
+            "nextjs",
+            "developer-tooling"
+        ],
+        url: `https://github.com/${owner}/${repo}`,
+        defaultBranch: "main",
+        updatedAt: new Date().toISOString(),
+        license: "MIT",
+        size: 58200,
+        createdAt: new Date(Date.now() - 1000 * 60 * 60 * 24 * 365).toISOString(),
+        homepage: null,
+        isPrivate: false,
+        ownerInfo: {
+            login: owner,
+            avatar_url: `https://avatars.githubusercontent.com/${owner}`
+        }
+    };
+}
+function mockFileTree() {
+    const items = [
+        "app",
+        "app/api",
+        "app/api/auth",
+        "app/api/auth/route.ts",
+        "app/api/repo",
+        "app/api/repo/connect.ts",
+        "app/api/repo/analyze.ts",
+        "app/api/users",
+        "app/api/users/route.ts",
+        "app/dashboard",
+        "app/dashboard/page.tsx",
+        "app/layout.tsx",
+        "app/page.tsx",
+        "app/providers.tsx",
+        "components",
+        "components/ui",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/input.tsx",
+        "components/layout",
+        "components/layout/Navbar.tsx",
+        "components/layout/Sidebar.tsx",
+        "components/repo",
+        "components/repo/RepoConnectForm.tsx",
+        "components/repo/RepoOverview.tsx",
+        "components/map",
+        "components/map/CodebaseMap.tsx",
+        "components/map/NodeDetailsPanel.tsx",
+        "lib",
+        "lib/auth.ts",
+        "lib/github.ts",
+        "lib/analyzer.ts",
+        "lib/summarizer.ts",
+        "lib/pr-insights.ts",
+        "lib/utils.ts",
+        "prisma",
+        "prisma/schema.prisma",
+        "prisma/seed.ts",
+        "public",
+        "public/logo.svg",
+        "public/hero.png",
+        "types",
+        "types/index.ts",
+        "utils",
+        "utils/parse-repo.ts",
+        "utils/date.ts",
+        "styles",
+        "styles/globals.css",
+        "README.md",
+        "package.json",
+        "tsconfig.json",
+        "tailwind.config.ts",
+        "next.config.js",
+        "postcss.config.js",
+        ".github",
+        ".github/workflows",
+        ".github/workflows/ci.yml"
+    ];
+    return items.map((path)=>{
+        const isTree = !path.includes(".") || path.endsWith("/workflows");
+        return {
+            path,
+            type: isTree ? "tree" : "blob",
+            size: isTree ? undefined : Math.max(120, path.length * 17),
+            sha: Buffer.from(path).toString("hex").slice(0, 40)
+        };
+    });
+}
+function mockPullRequests(count) {
+    return Array.from({
+        length: Math.max(25, count)
+    }).slice(0, count).map((_, index)=>{
+        const number = 1000 + index;
+        return {
+            number,
+            title: index % 5 === 0 ? `feat: implement onboarding analytics module ${index + 1}` : index % 4 === 0 ? `refactor: redesign API structure ${index + 1}` : `chore: maintenance update ${index + 1}`,
+            body: "Improves architecture and developer onboarding flow for repository analysis.",
+            state: index % 3 === 0 ? "open" : "closed",
+            author: `contributor${index % 8 + 1}`,
+            labels: index % 2 === 0 ? [
+                "enhancement",
+                "architecture"
+            ] : [
+                "maintenance"
+            ],
+            mergedAt: index % 3 === 0 ? null : new Date(Date.now() - index * 86400000).toISOString(),
+            createdAt: new Date(Date.now() - (index + 1) * 86400000).toISOString(),
+            htmlUrl: `https://github.com/mock/repo/pull/${number}`
+        };
+    });
+}
+function mockCommits(count) {
+    return Array.from({
+        length: Math.max(15, count)
+    }).slice(0, count).map((_, index)=>{
+        const sha = Buffer.from(`commit-${index}`).toString("hex").slice(0, 40);
+        return {
+            sha,
+            shortSha: sha.slice(0, 7),
+            message: `Implement module update ${index + 1}`,
+            author: `dev${index % 5 + 1}`,
+            authorAvatar: `https://avatars.githubusercontent.com/u/${20000 + index}`,
+            date: new Date(Date.now() - index * 3600000).toISOString(),
+            htmlUrl: `https://github.com/mock/repo/commit/${sha}`
+        };
+    });
+}
+function mockContributors(owner) {
+    return Array.from({
+        length: 8
+    }).map((_, index)=>({
+            login: `${owner}-dev-${index + 1}`,
+            avatarUrl: `https://avatars.githubusercontent.com/u/${30000 + index}`,
+            contributions: 220 - index * 19,
+            profileUrl: `https://github.com/${owner}-dev-${index + 1}`
+        }));
+}
+function mockReadme(owner, repo) {
+    return `# ${repo}\n\n${owner}/${repo} is a modern open source project designed to help teams ship scalable software quickly. It includes a modular architecture with API routes, reusable components, and strong developer tooling support. This repository emphasizes maintainable patterns, automated workflows, and practical onboarding for new contributors.`;
+}
+function mockLanguages() {
+    return {
+        TypeScript: 712340,
+        JavaScript: 145820,
+        CSS: 48220,
+        Prisma: 11240
+    };
+}
+function shouldExcludePath(path) {
+    return path.includes("node_modules/") || path.includes(".git/") || path.includes("dist/") || path.includes("build/");
+}
+async function getRepoDetails(owner, repo, token) {
+    try {
+        const data = await requestGitHubJson(`${GITHUB_API}/repos/${owner}/${repo}`, token);
+        const normalized = normalizeRepo(data.full_name, owner, repo);
+        return {
+            id: data.id,
+            owner: normalized.owner,
+            name: normalized.repo,
+            fullName: normalized.fullName,
+            description: data.description,
+            stars: data.stargazers_count,
+            forks: data.forks_count,
+            language: data.language,
+            topics: data.topics ?? [],
+            defaultBranch: data.default_branch,
+            openIssues: data.open_issues_count,
+            watchers: data.watchers_count,
+            url: data.html_url,
+            updatedAt: data.updated_at,
+            license: data.license?.spdx_id ?? null,
+            size: data.size,
+            createdAt: data.created_at,
+            homepage: data.homepage,
+            isPrivate: data.private,
+            ownerInfo: data.owner
+        };
+    } catch (error) {
+        console.error("getRepoDetails failed", error);
+        if (error instanceof GitHubApiError && error.code === "NOT_FOUND") {
+            throw error;
+        }
+        markMock();
+        return mockRepoDetails(owner, repo);
+    }
+}
+async function getFileTree(owner, repo, token) {
+    try {
+        const data = await requestGitHubJson(`${GITHUB_API}/repos/${owner}/${repo}/git/trees/HEAD?recursive=1`, token);
+        return data.tree.filter((item)=>!shouldExcludePath(item.path)).map((item)=>({
+                path: item.path,
+                type: item.type,
+                size: item.size,
+                sha: item.sha
+            }));
+    } catch (error) {
+        console.error("getFileTree failed", error);
+        if (error instanceof GitHubApiError && error.code === "NOT_FOUND") {
+            throw error;
+        }
+        markMock();
+        return mockFileTree();
+    }
+}
+async function getPullRequests(owner, repo, token, count = 30) {
+    try {
+        const data = await requestGitHubJson(`${GITHUB_API}/repos/${owner}/${repo}/pulls?state=all&per_page=${count}`, token);
+        return data.map((pr)=>({
+                number: pr.number,
+                title: pr.title,
+                body: pr.body,
+                state: pr.state,
+                author: pr.user.login,
+                labels: pr.labels.map((label)=>label.name),
+                mergedAt: pr.merged_at,
+                createdAt: pr.created_at,
+                htmlUrl: pr.html_url
+            }));
+    } catch (error) {
+        console.error("getPullRequests failed", error);
+        if (error instanceof GitHubApiError && error.code === "NOT_FOUND") {
+            throw error;
+        }
+        markMock();
+        return mockPullRequests(count);
+    }
+}
+async function getCommits(owner, repo, token, count = 15) {
+    try {
+        const data = await requestGitHubJson(`${GITHUB_API}/repos/${owner}/${repo}/commits?per_page=${count}`, token);
+        return data.map((item)=>({
+                sha: item.sha,
+                shortSha: item.sha.slice(0, 7),
+                message: item.commit.message,
+                author: item.author?.login ?? "unknown",
+                authorAvatar: item.author?.avatar_url,
+                date: item.commit.author.date,
+                htmlUrl: item.html_url
+            }));
+    } catch (error) {
+        console.error("getCommits failed", error);
+        if (error instanceof GitHubApiError && error.code === "NOT_FOUND") {
+            throw error;
+        }
+        markMock();
+        return mockCommits(count);
+    }
+}
+async function getContributors(owner, repo, token) {
+    try {
+        const data = await requestGitHubJson(`${GITHUB_API}/repos/${owner}/${repo}/contributors?per_page=10`, token);
+        return data.map((item)=>({
+                login: item.login,
+                avatarUrl: item.avatar_url,
+                contributions: item.contributions,
+                profileUrl: item.html_url
+            }));
+    } catch (error) {
+        console.error("getContributors failed", error);
+        if (error instanceof GitHubApiError && error.code === "NOT_FOUND") {
+            throw error;
+        }
+        markMock();
+        return mockContributors(owner);
+    }
+}
+async function getReadme(owner, repo, token) {
+    try {
+        const data = await requestGitHubJson(`${GITHUB_API}/repos/${owner}/${repo}/readme`, token);
+        if (data.encoding !== "base64") {
+            return data.content.slice(0, 2000);
+        }
+        return Buffer.from(data.content, "base64").toString("utf8").slice(0, 2000);
+    } catch (error) {
+        console.error("getReadme failed", error);
+        if (error instanceof GitHubApiError && error.code === "NOT_FOUND") {
+            throw error;
+        }
+        markMock();
+        return mockReadme(owner, repo).slice(0, 2000);
+    }
+}
+async function getLanguages(owner, repo, token) {
+    try {
+        return await requestGitHubJson(`${GITHUB_API}/repos/${owner}/${repo}/languages`, token);
+    } catch (error) {
+        console.error("getLanguages failed", error);
+        if (error instanceof GitHubApiError && error.code === "NOT_FOUND") {
+            throw error;
+        }
+        markMock();
+        return mockLanguages();
+    }
+}
+}),
+"[project]/developer-onboarding-app/app/api/repo/connect/route.ts [app-route] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "POST",
+    ()=>POST
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/node_modules/next/server.js [app-route] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__ = __turbopack_context__.i("[project]/developer-onboarding-app/node_modules/zod/v3/external.js [app-route] (ecmascript) <export * as z>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$auth$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/lib/auth.ts [app-route] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$github$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/lib/github.ts [app-route] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/developer-onboarding-app/lib/prisma.ts [app-route] (ecmascript)");
+;
+;
+;
+;
+;
+const schema = __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].object({
+    repoUrl: __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].string().min(1).optional(),
+    owner: __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].string().min(1).optional(),
+    name: __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].string().min(1).optional(),
+    githubToken: __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$zod$2f$v3$2f$external$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__z$3e$__["z"].string().min(1).optional()
+});
+function errorResponse(error, code, status) {
+    return __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
+        error,
+        code
+    }, {
+        status
+    });
+}
+function parseRepoInput(input) {
+    const trimmed = input.trim().replace(/\.git$/, "");
+    if (!trimmed) return null;
+    const url = trimmed.match(/^https?:\/\/github\.com\/([^/]+)\/([^/#?]+)/i);
+    if (url?.[1] && url?.[2]) {
+        return {
+            owner: url[1],
+            repo: url[2]
+        };
+    }
+    const plain = trimmed.match(/^([^/\s]+)\/([^/\s]+)$/);
+    if (plain?.[1] && plain?.[2]) {
+        return {
+            owner: plain[1],
+            repo: plain[2]
+        };
+    }
+    return null;
+}
+async function POST(request) {
+    try {
+        const session = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$auth$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["auth"])();
+        if (!session?.user?.id) {
+            return errorResponse("Unauthorized", "UNAUTHORIZED", 401);
+        }
+        const body = await request.json();
+        const parsed = schema.safeParse(body);
+        if (!parsed.success) {
+            return errorResponse("Invalid request body", "BAD_REQUEST", 400);
+        }
+        const directOwner = parsed.data.owner?.trim();
+        const directRepo = parsed.data.name?.trim();
+        const fromRepoUrl = parsed.data.repoUrl ? parseRepoInput(parsed.data.repoUrl) : null;
+        const owner = directOwner || fromRepoUrl?.owner;
+        const repo = directRepo || fromRepoUrl?.repo;
+        if (!owner || !repo) {
+            return errorResponse("Repository owner/name is required", "BAD_REQUEST", 400);
+        }
+        let details;
+        try {
+            details = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$github$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["getRepoDetails"])(owner, repo, parsed.data.githubToken);
+        } catch (error) {
+            console.error("connect/getRepoDetails", error);
+            if (error instanceof Error && error.message.toLowerCase().includes("not found")) {
+                return errorResponse("Repository not found", "NOT_FOUND", 404);
+            }
+            return errorResponse("Unable to fetch repository details", "GITHUB_FETCH_FAILED", 500);
+        }
+        const repository = await __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["prisma"].repository.upsert({
+            where: {
+                owner_name_userId: {
+                    owner,
+                    name: repo,
+                    userId: session.user.id
+                }
+            },
+            update: {
+                description: details.description,
+                stars: details.stars,
+                forks: details.forks,
+                language: details.language,
+                fullName: details.fullName,
+                url: details.url,
+                githubToken: parsed.data.githubToken ?? null,
+                userId: session.user.id
+            },
+            create: {
+                owner,
+                name: repo,
+                fullName: details.fullName,
+                description: details.description,
+                stars: details.stars,
+                forks: details.forks,
+                language: details.language,
+                url: details.url,
+                githubToken: parsed.data.githubToken ?? null,
+                userId: session.user.id
+            }
+        });
+        return __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
+            success: true,
+            repository
+        }, {
+            status: 200
+        });
+    } catch (error) {
+        console.error("POST /api/repo/connect", error);
+        return errorResponse("Failed to connect repository", "SERVER_ERROR", 500);
+    }
+}
+}),
+];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__e1f9b702._.js.map

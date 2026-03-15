@@ -1,0 +1,45 @@
+[00:00:01.575] Server  LOG     ✓ Ready in 1157ms
+[00:03:53.735] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:19.483] Server  WARN    Error: Route "/repo" used `searchParams.repoId`. `searchParams` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:05:04.465] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].repository.upsert()` invocation in\nC:\\Users\\user\\OneDrive\\Desktop\\#cyber1\\developer-onboarding-app\\.next\\dev\\server\\chunks\\[root-of-the-server]__8720a343._.js:492:201\n\n  489     }\n  490     return errorResponse(\"Unable to fetch repository details\", \"GITHUB_FETCH_FAILED\", 500);\n  491 }\n→ 492 const repository = await __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].repository.upsert({\n        where: {\n          owner_name_userId: {\n            owner: \"Hiruthik07\",\n            name: \"tome-cys\",\n            userId: \"cmmqh13c60001lpwnip279fk6\"\n          }\n        },\n        update: {\n          description: null,\n          stars: undefined,\n          forks: 1,\n          language: \"HTML\",\n          fullName: undefined,\n          url: \"https://api.github.com/repos/Hiruthik07/tome-cys\",\n          githubToken: null,\n          userId: \"cmmqh13c60001lpwnip279fk6\"\n        },\n        create: {\n          owner: \"Hiruthik07\",\n          name: \"tome-cys\",\n          description: null,\n          stars: undefined,\n          forks: 1,\n          language: \"HTML\",\n          url: \"https://api.github.com/repos/Hiruthik07/tome-cys\",\n          githubToken: null,\n          userId: \"cmmqh13c60001lpwnip279fk6\",\n      +   fullName: String\n        }\n      })\n\nArgument `fullName` is missing."
+[00:05:04.736] Server  ERROR   POST /api/repo/connect PrismaClientValidationError: 
+Invalid `__TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["prisma"].repository.upsert()` invocation in
+C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\.next\dev\server\chunks\[root-of-the-server]__8720a343._.js:492:201
+
+  489     }
+  490     return errorResponse("Unable to fetch repository details", "GITHUB_FETCH_FAILED", 500);
+  491 }
+→ 492 const repository = await __TURBOPACK__imported__module__$5b$project$5d2f$developer$2d$onboarding$2d$app$2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["prisma"].repository.upsert({
+        where: {
+          owner_name_userId: {
+            owner: "Hiruthik07",
+            name: "tome-cys",
+            userId: "cmmqh13c60001lpwnip279fk6"
+          }
+        },
+        update: {
+          description: null,
+          stars: undefined,
+          forks: 1,
+          language: "HTML",
+          fullName: undefined,
+          url: "https://api.github.com/repos/Hiruthik07/tome-cys",
+          githubToken: null,
+          userId: "cmmqh13c60001lpwnip279fk6"
+        },
+        create: {
+          owner: "Hiruthik07",
+          name: "tome-cys",
+          description: null,
+          stars: undefined,
+          forks: 1,
+          language: "HTML",
+          url: "https://api.github.com/repos/Hiruthik07/tome-cys",
+          githubToken: null,
+          userId: "cmmqh13c60001lpwnip279fk6",
+      +   fullName: String
+        }
+      })
+
+Argument `fullName` is missing.
+[00:05:04.845] Browser ERROR   RepoConnectForm submit {}

@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #080C14;
+  --bg-surface: #0D1117;
+  --bg-card: #161B22;
+  --border: #21262D;
+  --accent-blue: #2F81F7;
+  --accent-green: #56D364;
+  --accent-red: #F78166;
+  --text-primary: #E6EDF3;
+  --text-secondary: #8B949E;
+  --text-muted: #484F58;
+
+  --background: 223 44% 6%;
+  --foreground: 210 24% 92%;
+  --card: 218 24% 12%;
+  --card-foreground: 210 24% 92%;
+  --primary: 212 92% 58%;
+  --primary-foreground: 210 40% 98%;
+  --muted: 215 16% 18%;
+  --muted-foreground: 215 9% 60%;
+  --ring: 212 92% 58%;
+}
+
+* {
+  border-color: var(--border);
+  transition: all 0.2s ease;
+}
+
+*::selection {
+  background: rgba(47, 129, 247, 0.4);
+  color: var(--text-primary);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Syne', 'Inter', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+code,
+pre,
+.font-mono,
+[data-metric='true'] {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-blue);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(47, 129, 247, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 129, 247, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.noise-overlay {
+  position: relative;
+}
+
+.noise-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.14;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.26'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+
+.glass-card {
+  background: rgba(22, 27, 34, 0.8);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(33, 38, 45, 0.8);
+  border-radius: 14px;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #2F81F7, #56D364);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-border {
+  position: relative;
+  background: linear-gradient(var(--bg-surface), var(--bg-surface)) padding-box,
+    linear-gradient(120deg, rgba(47, 129, 247, 0.8), rgba(86, 211, 100, 0.8), rgba(47, 129, 247, 0.8)) border-box;
+  border: 1px solid transparent;
+  background-size: 100% 100%, 200% 200%;
+  animation: gradient-shift 5s ease infinite;
+}
+
+.glow-btn {
+  box-shadow: 0 0 20px rgba(47, 129, 247, 0.3);
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 32px rgba(47, 129, 247, 0.6);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+.stagger-1 { animation-delay: 0ms; }
+.stagger-2 { animation-delay: 100ms; }
+.stagger-3 { animation-delay: 200ms; }
+.stagger-4 { animation-delay: 300ms; }
+
+.skeleton {
+  background: linear-gradient(90deg, rgba(33, 38, 45, 0.8), rgba(47, 129, 247, 0.12), rgba(33, 38, 45, 0.8));
+  background-size: 200% 100%;
+  animation: shimmer 1.8s linear infinite;
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 rgba(47, 129, 247, 0); }
+  50% { box-shadow: 0 0 24px rgba(47, 129, 247, 0.45); }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes slide-in-right {
+  0% { transform: translateX(16px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes check-bounce {
+  0% { transform: scale(0.86); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}

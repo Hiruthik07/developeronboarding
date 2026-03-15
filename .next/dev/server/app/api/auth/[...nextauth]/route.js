@@ -1,0 +1,11 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/auth/[...nextauth]/route.js")
+R.c("server/chunks/82bc4_next_e91e797d._.js")
+R.c("server/chunks/82bc4_next-auth_6d0634d1._.js")
+R.c("server/chunks/82bc4_openid-client_ee9d078a._.js")
+R.c("server/chunks/82bc4_62ab7447._.js")
+R.c("server/chunks/82bc4_zod_v3_6c032852._.js")
+R.c("server/chunks/[root-of-the-server]__327a21d7._.js")
+R.c("server/chunks/[root-of-the-server]__aec5ce95._.js")
+R.c("server/chunks/a5bd9__next-internal_server_app_api_auth_[___nextauth]_route_actions_9cf19fb3.js")
+R.m("[project]/developer-onboarding-app/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/developer-onboarding-app/app/api/auth/[...nextauth]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/developer-onboarding-app/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/developer-onboarding-app/app/api/auth/[...nextauth]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

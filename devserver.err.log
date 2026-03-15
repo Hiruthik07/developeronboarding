@@ -1,0 +1,226 @@
+ ⨯ Internal error: Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\client\components\app-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267034
+    at eN (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267229)
+    at eF (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:272113)
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265943
+    at Array.toJSON (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:266407)
+    at stringify (<anonymous>)
+    at eq (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:274775)
+    at eJ (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:275293)
+    at Timeout._onTimeout (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265080)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+digest: "614937421"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1602018499"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\button.tsx#Button" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "513929871"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1602018499"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\button.tsx#Button" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "513929871"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1602018499"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#Card" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2668340495"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardHeader" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "4243016239"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardTitle" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1552449999"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardContent" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "621279439"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#Card" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2668340495"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardHeader" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "4243016239"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardTitle" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1552449999"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardContent" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "621279439"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#Card" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2668340495"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardHeader" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "4243016239"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardTitle" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1552449999"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardContent" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "621279439"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#Card" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2668340495"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardHeader" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "4243016239"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardTitle" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1552449999"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardContent" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "621279439"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#Card" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2668340495"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardHeader" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "4243016239"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardTitle" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1552449999"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardContent" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "621279439"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#Card" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2668340495"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardHeader" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "4243016239"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardTitle" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1552449999"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\components\ui\card.tsx#CardContent" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "621279439"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1602018499"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1602018499"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "1602018499"
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\app\providers.tsx#Providers" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "3142473327"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2280396035"
+ ⨯     at stringify (<anonymous>)
+    at stringify (<anonymous>)
+digest: "2388064323"
+ ⨯ Internal error: Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\client\components\error-boundary.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267034
+    at eN (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267229)
+    at eF (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:272113)
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265943
+    at Object.toJSON (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:266407)
+    at stringify (<anonymous>)
+    at eq (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:274775)
+    at eJ (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:275293)
+    at Timeout._onTimeout (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265080)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+digest: "1835919009"
+ ⨯ Internal error: Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\client\components\app-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267034
+    at eN (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267229)
+    at eF (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:272113)
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265943
+    at Array.toJSON (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:266407)
+    at stringify (<anonymous>)
+    at eq (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:274775)
+    at eJ (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:275293)
+    at Timeout._onTimeout (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265080)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+digest: "614937421"
+ ⨯ Internal error: Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\client\components\app-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267034
+    at eN (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267229)
+    at eF (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:272113)
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265943
+    at Array.toJSON (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:266407)
+    at stringify (<anonymous>)
+    at eq (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:274775)
+    at eJ (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:275293)
+    at Timeout._onTimeout (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265080)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+digest: "614937421"
+ ⨯ Internal error: Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\client\components\error-boundary.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267034
+    at eN (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267229)
+    at eF (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:272113)
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265943
+    at Object.toJSON (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:266407)
+    at stringify (<anonymous>)
+    at eq (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:274775)
+    at eJ (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:275293)
+    at Timeout._onTimeout (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265080)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+digest: "1835919009"
+Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\client\components\app-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267034
+    at eN (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267229)
+    at eF (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:272113)
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265943
+    at Array.toJSON (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:266407)
+    at stringify (<anonymous>)
+    at eq (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:274775)
+    at eJ (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:275293)
+    at Timeout._onTimeout (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265080)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7) {
+  digest: '614937421'
+}
+ ⨯ Error: Could not find the module "C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\client\components\app-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267034
+    at eN (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:267229)
+    at eF (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:272113)
+    at C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265943
+    at Array.toJSON (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:266407)
+    at stringify (<anonymous>)
+    at eq (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:274775)
+    at eJ (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:275293)
+    at Timeout._onTimeout (C:\Users\user\OneDrive\Desktop\#cyber1\developer-onboarding-app\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:35:265080)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7) {
+  digest: '614937421',
+  page: '/'
+}

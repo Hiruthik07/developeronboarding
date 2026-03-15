@@ -1,0 +1,61 @@
+{
+  "name": "developer-onboarding-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "prisma:seed": "prisma db seed"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@auth/prisma-adapter": "^1",
+    "@google/generative-ai": "^0.16.1",
+    "@isomorphic-git/lightning-fs": "^4.6.2",
+    "@octokit/rest": "^22.0.1",
+    "@prisma/client": "^5",
+    "@radix-ui/react-avatar": "^1",
+    "@radix-ui/react-dialog": "^1",
+    "@radix-ui/react-dropdown-menu": "^2",
+    "@radix-ui/react-label": "^2",
+    "@radix-ui/react-progress": "^1",
+    "@radix-ui/react-scroll-area": "^1",
+    "@radix-ui/react-select": "^2",
+    "@radix-ui/react-separator": "^1",
+    "@radix-ui/react-slot": "^1",
+    "@radix-ui/react-tabs": "^1",
+    "@radix-ui/react-tooltip": "^1",
+    "@types/react-dom": "^19.2.3",
+    "@xyflow/react": "^12",
+    "bcryptjs": "^2",
+    "class-variance-authority": "^0.7",
+    "clsx": "^2",
+    "isomorphic-git": "^1.37.4",
+    "lucide-react": "^0.400.0",
+    "next": "^16.1.6",
+    "next-auth": "^4",
+    "openai": "^4.104.0",
+    "pg": "^8.20.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwind-merge": "^2",
+    "typescript": "^5",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2",
+    "@types/node": "^20",
+    "@types/react": "^19.2.14",
+    "autoprefixer": "^10",
+    "postcss": "^8",
+    "prisma": "^5",
+    "tailwindcss": "^3",
+    "tsx": "^4"
+  }
+}

@@ -1,0 +1,14 @@
+
+> developer-onboarding-app@1.0.0 dev
+> next dev --port 3011
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3011
+  - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 1580ms (599 modules)
+ ✓ Compiled /_error in 332ms (823 modules)
+ GET / 500 in 2511ms
